@@ -1,4 +1,4 @@
-# Remote-Sunrise-Helper-for-Windows-Unauthenticated-File-Read
+# Remote Sunrise Helper for Windows Unauthenticated File Read
 
 ```
 #!/usr/bin/env python3
